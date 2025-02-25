@@ -1,3 +1,5 @@
+# 更新履歴
+
 🔗 [Releases](https://github.com/ureishi/QvPen/releases)
 
 ---
