@@ -12,7 +12,7 @@
 
 ## v3.3.11
 #### 🍀 改善・修正
-- 自分が書いた線全体を削除する機能が、ある人数から機能しなくなっていた問題を修正([@hishikada](https://x.com/hishikada))
+- 自分が書いた線全体を削除する機能が、特定の人数を超えると機能しなくなっていた問題を修正([@hishikada](https://x.com/hishikada))
 
 ---
 
@@ -31,7 +31,7 @@
 
 ## v3.3.8
 #### 🍀 改善・修正
-- ペン先マーカーで他のUdonをInteractできる機能が対象のUdonの`Disable Interactive`設定を尊重するように変更(#28 [@JLChnToZ](https://x.com/JLChnToZ))
+- ペン先マーカーで他のUdonをInteractできる機能が対象のUdonの`Disable Interactive`設定を尊重するように変更([@JLChnToZ](https://x.com/JLChnToZ), #28)
 
 ---
 
