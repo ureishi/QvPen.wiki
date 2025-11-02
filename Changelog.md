@@ -44,7 +44,7 @@
 
 ## v3.3.6
 #### 🍀 改善・修正
-- PenManagerで設定したinkWidthが反映されない問題を修正
+- `PenManager`で設定した`inkWidth`が反映されない問題を修正
 
 ---
 
@@ -62,7 +62,7 @@
 
 ## v3.3.3
 #### 🍀 改善・修正
-- Clearボタンの画像をEraseに変更。またInteracttion TextもEraseに変更
+- Clearボタンの画像をEraseに変更。また`Interacttion Text`もEraseに変更
 
 ---
 
